@@ -190,6 +190,10 @@ section{position:relative;z-index:1;}
   background:linear-gradient(135deg,#fff,var(--blue));
   -webkit-background-clip:text;-webkit-text-fill-color:transparent;
 }
+.about-grid{
+  display:grid;grid-template-columns:1fr 1fr;
+  gap:3rem;align-items:start;
+}
 
 /* ── SKILLS ── */
 #skills{padding:4rem 4rem 7rem;}
@@ -377,7 +381,16 @@ footer{
   .hero-inner{grid-template-columns:1fr;gap:2rem;}
   #cube-canvas{height:280px;}
   #about,#skills,#experience,#projects,#contact{padding:4rem 1.5rem;}
+  .about-grid{grid-template-columns:1fr;gap:2rem;}
   footer{padding:1.5rem;flex-direction:column;gap:.5rem;text-align:center;}
+}
+@media(max-width:520px){
+  .hero-role{font-size:1.05rem;}
+  .hero-btns{flex-direction:column;align-items:stretch;}
+  .btn-primary,.btn-outline{text-align:center;}
+  .stats-bar{gap:1.5rem;}
+  .skills-grid,.projects-grid{grid-template-columns:minmax(0,1fr);}
+  .contact-chip{max-width:100%;overflow-wrap:anywhere;}
 }
 </style>
 </head>
@@ -433,7 +446,7 @@ footer{
   <div class="section-inner">
     <div class="section-eyebrow">Who I am</div>
     <div class="section-title reveal">About Me</div>
-    <div style="display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:start;" class="reveal">
+    <div class="about-grid reveal">
       <div>
         <p style="color:var(--muted);line-height:1.85;font-size:.95rem;margin-bottom:1.2rem;">
           I'm a Senior Frontend Engineer / Frontend Team Lead based in <span style="color:var(--white)">Delhi, India</span>, with 6 years leading frontend architecture and delivery for production web and mobile products. I specialise in <span style="color:var(--cyan)">React.js, Next.js, TypeScript,</span> and <span style="color:var(--cyan)">React Native</span>.
